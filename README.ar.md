@@ -1,4 +1,4 @@
-<p align="center"><a href="./README.md">English</a> &nbsp;·&nbsp; <a href="./README.zh.md">简体中文</a> &nbsp;·&nbsp; <a href="./README.es.md">Español</a> &nbsp;·&nbsp; <strong>العربية</strong> &nbsp;·&nbsp; <a href="./README.pt.md">Português</a></p>
+<p align="center"><a href="./README.md">English</a> &nbsp;·&nbsp; <a href="./README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="./README.zh.md">简体中文</a> &nbsp;·&nbsp; <a href="./README.es.md">Español</a> &nbsp;·&nbsp; <strong>العربية</strong> &nbsp;·&nbsp; <a href="./README.pt.md">Português</a></p>
 
 <p align="center"><a href="images/hero-ar.png"><img width="100%" src="images/hero-ar.png" alt="Orbit · مرّر المؤشر لتظهر أدواتك."></a></p>
 

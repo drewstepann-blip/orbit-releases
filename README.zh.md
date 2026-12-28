@@ -1,4 +1,4 @@
-<p align="center"><a href="./README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong> &nbsp;·&nbsp; <a href="./README.es.md">Español</a> &nbsp;·&nbsp; <a href="./README.ar.md">العربية</a> &nbsp;·&nbsp; <a href="./README.pt.md">Português</a></p>
+<p align="center"><a href="./README.md">English</a> &nbsp;·&nbsp; <a href="./README.ru.md">Русский</a> &nbsp;·&nbsp; <strong>简体中文</strong> &nbsp;·&nbsp; <a href="./README.es.md">Español</a> &nbsp;·&nbsp; <a href="./README.ar.md">العربية</a> &nbsp;·&nbsp; <a href="./README.pt.md">Português</a></p>
 
 <p align="center"><a href="images/hero-zh.png"><img width="100%" src="images/hero-zh.png" alt="Orbit · 鼠标轻轻一移，常用功能即刻可用。"></a></p>
 

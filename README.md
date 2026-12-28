@@ -1,4 +1,4 @@
-<p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh.md">简体中文</a> &nbsp;·&nbsp; <a href="./README.es.md">Español</a> &nbsp;·&nbsp; <a href="./README.ar.md">العربية</a> &nbsp;·&nbsp; <a href="./README.pt.md">Português</a></p>
+<p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="./README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="./README.zh.md">简体中文</a> &nbsp;·&nbsp; <a href="./README.es.md">Español</a> &nbsp;·&nbsp; <a href="./README.ar.md">العربية</a> &nbsp;·&nbsp; <a href="./README.pt.md">Português</a></p>
 
 # Orbit — Dynamic Island for Windows 11
 

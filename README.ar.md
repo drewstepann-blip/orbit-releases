@@ -6,6 +6,8 @@
 
 <p dir="rtl" align="right">مرّر المؤشر فوق الجزيرة أعلى الشاشة لفتح Orbit. يمكنك إيقاف الموسيقى مؤقتًا أو معرفة حالة الطقس أو تشغيل المؤقّت من دون مغادرة تطبيقك. تنطوي الجزيرة تلقائيًا عند إبعاد المؤشر.</p>
 
+<p dir="rtl" align="right"><strong>خفيف من حيث التصميم.</strong> كُتب Orbit بلغة Rust، ويستخدم واجهة أصلية تعتمد على Direct2D وDirectComposition دون تضمين متصفح WebView2. ولا يعيد رسم الواجهة إلا عند الحاجة، مما يساعد على تقليل استهلاك المعالج ومعالج الرسوميات والذاكرة.</p>
+
 <p align="center"><a href="images/weather-ar.png"><img width="49%" src="images/weather-ar.png" alt="اطّلع على الطقس — اختر يومًا من الأيام السبعة المقبلة لمعرفة درجة الحرارة واحتمال هطول الأمطار."></a> <a href="images/timer-ar.png"><img width="49%" src="images/timer-ar.png" alt="اضبط مؤقّت التركيز — مرّر لضبط الساعات والدقائق والثواني، أو ابدأ جلسة بومودورو لمدة 25 دقيقة."></a></p>
 
 <p align="center"><a href="images/chat-ar.png"><img width="49%" src="images/chat-ar.png" alt="اطرح سؤالًا — تابع المحادثة باستخدام Ollama أو واجهة برمجة تطبيقات متوافقة مع OpenAI."></a> <a href="images/translate-ar.png"><img width="49%" src="images/translate-ar.png" alt="قارن الترجمة بالنص الأصلي — اكتشف لغة النص تلقائيًا وبدّل بين اللغتين وانسخ الترجمة."></a></p>

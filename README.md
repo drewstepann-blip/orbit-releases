@@ -4,6 +4,8 @@
 
 **A native desktop island for the things you do every day.** Control music, check the weather, start a timer, edit screenshots and process files without leaving the app you're using. Hover over the island to expand it; move away and it folds back up.
 
+**Lightweight by design.** Built in Rust with a native Direct2D and DirectComposition interface, without an embedded WebView2 browser. Orbit redraws only when needed, keeping CPU, GPU and memory overhead low.
+
 ### [⬇ Download Orbit for Windows 11 (x64)](https://github.com/drewstepann-blip/orbit-releases/releases/latest)
 
 [Latest release notes](https://github.com/drewstepann-blip/orbit-releases/releases) · [Report a bug or suggest a feature](https://github.com/drewstepann-blip/orbit-releases/issues)

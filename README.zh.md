@@ -6,6 +6,8 @@
 
 <p>将鼠标指针移到屏幕顶部的灵动岛上，即可展开 Orbit。无需离开当前应用，就能暂停音乐、查看天气或启动计时器。移开指针后，Orbit 会自动收起。</p>
 
+<p><strong>轻量化设计。</strong> Orbit 使用 Rust 编写，采用原生 Direct2D 和 DirectComposition 界面，无需嵌入 WebView2 浏览器。仅在需要时重绘界面，减少 CPU、GPU 和内存资源占用。</p>
+
 <p align="center"><a href="images/weather-zh.png"><img width="49%" src="images/weather-zh.png" alt="查看天气预报 — 浏览未来七天的天气，选择日期查看气温和降雨概率。"></a> <a href="images/timer-zh.png"><img width="49%" src="images/timer-zh.png" alt="开启专注计时 — 滚动设置时、分、秒，或开始一个 25 分钟的番茄钟。"></a></p>
 
 <p align="center"><a href="images/chat-zh.png"><img width="49%" src="images/chat-zh.png" alt="随时提问 — 使用 Ollama 或兼容 OpenAI 的 API 继续对话。"></a> <a href="images/translate-zh.png"><img width="49%" src="images/translate-zh.png" alt="对照翻译 — 自动检测原文语言，切换翻译方向，一键复制译文。"></a></p>

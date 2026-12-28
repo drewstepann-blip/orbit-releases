@@ -6,6 +6,8 @@
 
 <p>Passe o mouse sobre a ilha no topo da tela para abrir o Orbit. Pause a música, confira o tempo ou inicie um temporizador sem sair do aplicativo. Ao afastar o cursor, a ilha se recolhe.</p>
 
+<p><strong>Leve por natureza.</strong> O Orbit é escrito em Rust e utiliza uma interface nativa com Direct2D e DirectComposition, sem incorporar um navegador WebView2. A interface é redesenhada apenas quando necessário, mantendo baixo o uso de CPU, GPU e memória.</p>
+
 <p align="center"><a href="images/weather-pt.png"><img width="49%" src="images/weather-pt.png" alt="Confira a previsão — Escolha um dos próximos sete dias para ver a temperatura e a chance de chuva."></a> <a href="images/timer-pt.png"><img width="49%" src="images/timer-pt.png" alt="Programe seu tempo de foco — Role para ajustar horas, minutos e segundos ou inicie um Pomodoro de 25 minutos."></a></p>
 
 <p align="center"><a href="images/chat-pt.png"><img width="49%" src="images/chat-pt.png" alt="Faça uma pergunta — Continue a conversa com o Ollama ou uma API compatível com a OpenAI."></a> <a href="images/translate-pt.png"><img width="49%" src="images/translate-pt.png" alt="Compare a tradução — Detecte o idioma de origem, inverta os idiomas e copie a tradução."></a></p>
